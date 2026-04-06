@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #0f172a; /* dark background */
+}
+
+/* Main App Layout */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  max-width: 900px;
+  margin: auto;
+  background: #111827;
+  border-left: 1px solid #1f2937;
+  border-right: 1px solid #1f2937;
+}
+
+/* Header */
+.chat-header {
+  padding: 1rem;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: white;
+  border-bottom: 1px solid #1f2937;
+  background: #111827;
+}
+
+/* Chat Messages Area */
+.chat-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Message Bubble Base */
+.message {
+  max-width: 75%;
+  padding: 0.75rem 1rem;
+  border-radius: 1rem;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+/* Bot Message */
+.message.bot {
+  background: #1f2937;
+  color: #e5e7eb;
+  align-self: flex-start;
+  border-bottom-left-radius: 0.2rem;
+}
+
+/* User Message */
+.message.user {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  align-self: flex-end;
+  border-bottom-right-radius: 0.2rem;
+}
+
+/* Input Area */
+.chat-input-area {
+  display: flex;
+  padding: 0.75rem;
+  border-top: 1px solid #1f2937;
+  background: #111827;
+}
+
+/* Input */
+.chat-input {
+  flex: 1;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  border: none;
+  outline: none;
+  background: #1f2937;
+  color: white;
+  font-size: 1rem;
+}
+
+/* Send Button */
+.send-button {
+  margin-left: 0.5rem;
+  padding: 0 1rem;
+  border: none;
+  border-radius: 0.75rem;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.send-button:hover {
+  opacity: 0.9;
+}
+
+.send-button:active {
+  transform: scale(0.95);
+}
+
+/* Scrollbar (optional clean look) */
+.chat-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-body::-webkit-scrollbar-thumb {
+  background: #374151;
+  border-radius: 10px;
+}
